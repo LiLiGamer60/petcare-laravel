@@ -1,0 +1,1 @@
+Base scaffold. Faltan módulos CRUD, roles, permisos, seeders y documentación de instalación completa; no presentarlo como final hasta implementar y probar.
