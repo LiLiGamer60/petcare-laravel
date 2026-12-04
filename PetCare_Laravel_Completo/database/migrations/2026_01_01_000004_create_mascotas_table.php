@@ -1,0 +1,3 @@
+<?php
+use Illuminate\Database\Migrations\Migration; use Illuminate\Database\Schema\Blueprint; use Illuminate\Support\Facades\Schema;
+return new class extends Migration { public function up():void { Schema::create('mascotas',function(Blueprint $t){$t->id();$t->string('nombre');$t->string('especie');$t->string('raza')->nullable();$t->unsignedTinyInteger('edad')->nullable();$t->enum('sexo',['Macho','Hembra','No especificado'])->default('No especificado');$t->enum('estado',['Disponible','En proceso','Adoptado'])->default('Disponible');$t->text('descripcion')->nullable();$t->foreignId('categoria_id')->nullable()->constrained()->nullOnDelete();$t->timestamps();}); } public function down():void{Schema::dropIfExists('mascotas');}};
